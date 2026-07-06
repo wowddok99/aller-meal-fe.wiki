@@ -3,7 +3,33 @@
 ## Latest
 
 - [ai-agent-guidelines-v2026.07.06-r2.zip](ai-agent-guidelines-v2026.07.06-r2.zip)
-- Updated: 2026-07-06 23:45:16 KST
+- Updated: 2026-07-06 23:47:05 KST
+
+## Package Contents
+
+각 버전 zip에는 아래 파일/폴더가 포함됩니다.
+
+- `AGENTS.md`
+- `.agents/`
+- `.codex/`
+
+## Version Rule
+
+버전명은 아래 형식을 사용합니다.
+
+- `ai-agent-guidelines-vYYYY.MM.DD.zip`
+
+같은 날짜에 추가 갱신이 필요한 경우 revision suffix를 붙입니다.
+
+- `ai-agent-guidelines-vYYYY.MM.DD-r1.zip`
+- `ai-agent-guidelines-vYYYY.MM.DD-r2.zip`
+
+## Update Rule
+
+새 버전을 등록할 때는 아래 항목을 갱신합니다.
+
+- Latest 링크를 새 zip 파일로 교체
+- Versions 표 맨 위에 새 버전 한 줄 추가
 
 ## Versions
 
