@@ -2,8 +2,8 @@
 
 ## Latest
 
-- [ai-agent-guidelines-v2026.07.11.zip](ai-agent-guidelines-v2026.07.11.zip)
-- Updated: 2026-07-11 14:45:04 대한민국 표준시
+- [ai-agent-guidelines-v2026.07.24.zip](ai-agent-guidelines-v2026.07.24.zip)
+- Updated: 2026-07-24 12:48:42 KST
 
 ## Package Contents
 
@@ -35,6 +35,7 @@
 
 | Version | Date | File |
 |---|---|---|
+| v2026.07.24 | 2026-07-24 | [Download](ai-agent-guidelines-v2026.07.24.zip) |
 | v2026.07.11 | 2026-07-11 | [Download](ai-agent-guidelines-v2026.07.11.zip) |
 | v2026.07.07 | 2026-07-07 | [Download](ai-agent-guidelines-v2026.07.07.zip) |
 | v2026.07.06-r3 | 2026-07-06 | [Download](ai-agent-guidelines-v2026.07.06-r3.zip) |
