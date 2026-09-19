@@ -3,7 +3,7 @@
 ## Latest
 
 - [ai-agent-guidelines-v2026.09.19.zip](ai-agent-guidelines-v2026.09.19.zip)
-- Updated: 2026-09-19 11:28:19 대한민국 표준시
+- Updated: 2026-09-19 11:29:04 대한민국 표준시
 
 ## Package Contents
 
