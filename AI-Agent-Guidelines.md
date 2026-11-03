@@ -2,8 +2,8 @@
 
 ## Latest
 
-- [ai-agent-guidelines-v2026.10.25-r1.zip](ai-agent-guidelines-v2026.10.25-r1.zip)
-- Updated: 2026-10-25 22:11:13 KST
+- [ai-agent-guidelines-v2026.11.03.zip](ai-agent-guidelines-v2026.11.03.zip)
+- Updated: 2026-11-03 16:08:09 KST
 
 ## Package Contents
 
@@ -35,6 +35,7 @@
 
 | Version | Date | File |
 |---|---|---|
+| v2026.11.03 | 2026-11-03 | [Download](ai-agent-guidelines-v2026.11.03.zip) |
 | v2026.10.25-r1 | 2026-10-25 | [Download](ai-agent-guidelines-v2026.10.25-r1.zip) |
 | v2026.10.25 | 2026-10-25 | [Download](ai-agent-guidelines-v2026.10.25.zip) |
 | v2026.10.24 | 2026-10-24 | [Download](ai-agent-guidelines-v2026.10.24.zip) |
